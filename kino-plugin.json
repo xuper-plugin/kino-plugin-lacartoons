@@ -1,8 +1,8 @@
 {
   "id": "lacartoons",
   "name": "LA Cartoons Plus",
-  "version": "0.4.10",
-  "apiVersion": 30,
+  "version": "0.4.11",
+  "apiVersion": 31,
   "entry": "plugin.js",
   "icon": "icon.png",
   "description": "Dibujos animados clásicos doblados al español de lacartoons.com: por cadena (Nickelodeon, Cartoon Network, Disney…), con sección propia, categorías, temporadas y capítulos.",
@@ -160,6 +160,9 @@
   },
   "signature": {
     "authorKey": "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
-    "value": "b1a6b8c3bb2c0fd8e7e975b8c357c62ceca39cc7e408b17ccb44f0df06f8b2b8d42c3a36790c7c67663c3afe3b51e8560eb06e4e1561cc3d09377b6649ddeb07"
-  }
+    "value": "13d5ee42b3b07af21a5492e5b64a7cdde469abf25288107e7189de1145c96c748b9de5659fdfb8c86d240366127bd41ac99cc605b7258c64b207b7c22602dd0b"
+  },
+  "bundles": [
+    "xuper-plugin/kino-plugin-kino-resolver"
+  ]
 }
