@@ -1,7 +1,7 @@
 {
   "id": "lacartoons",
   "name": "LA Cartoons Plus",
-  "version": "0.4.11",
+  "version": "0.5.0",
   "apiVersion": 31,
   "entry": "plugin.js",
   "icon": "icon.png",
@@ -160,7 +160,7 @@
   },
   "signature": {
     "authorKey": "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
-    "value": "13d5ee42b3b07af21a5492e5b64a7cdde469abf25288107e7189de1145c96c748b9de5659fdfb8c86d240366127bd41ac99cc605b7258c64b207b7c22602dd0b"
+    "value": "0a2a0acfff1e04ed3c7d812523b4cc9151415752deabb522f8861ea76a84848db2869c37d9b882145dc39bc4b88da16475dee36a0660119de4e967a9228cc50b"
   },
   "bundles": [
     "xuper-plugin/kino-plugin-kino-resolver"
