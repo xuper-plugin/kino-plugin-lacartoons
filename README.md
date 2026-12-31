@@ -8,34 +8,35 @@ Plugin de [Kino](https://github.com/kinotvapp/kino-light) para ver **dibujos ani
 
 ## Instalar
 
-En Kino: **Ajustes ▸ Plugins ▸ Agregar**, y pega:
+En Kino: **Plugins ▸ Agregar plugins ▸ +** (en la TV, **Ajustes ▸ Plugins ▸ +**), y pega:
 
 ```
 xuper-plugin/kino-plugin-lacartoons
 ```
 
+Necesita el plugin **Kino Resolver** (`xuper-plugin/kino-plugin-kino-resolver`), que abre los servidores de video: mientras falte,
+la pantalla muestra el botón para instalarlo y no reproduce nada.
+
 ## Qué trae
 
-- **Una sección propia** («Dibujos», en Inicio en el teléfono y en la barra lateral en la TV) con una pestaña por cadena —*Nickelodeon*,
+- **Una pantalla propia** (se abre desde el botón **Plugins**) con una pestaña por cadena —*Nickelodeon*,
   *Cartoon Network*, *Fox Kids*, *Hanna Barbera*, *Disney*, *Warner Channel*, *Marvel* y *Otros*— y un destacado con la primera carátula.
 - **Inicio** con una fila por cadena (cada una con «Ver más» y páginas), **categorías** con las ocho cadenas y **búsqueda** por título.
 - **Series con sus temporadas y capítulos**, con sinopsis, carátula y fondo del sitio.
-- **Reproducción** con los dos reproductores del sitio: ok.ru (un MP4) y RPMVid (HLS). Kino abre el primero que funcione y deja el otro en
-  el menú **Servidor**. También se puede **descargar**.
+- **Reproducción** con los reproductores del sitio (ok.ru, RPMVid, VidHide y StreamWish), que abre Kino Resolver. Suena el primero que funcione
+  y los demás quedan en el menú **Servidor**. También se puede **descargar**.
 - **Ajustes ▸ LA Cartoons Plus**: servidor preferido (automático, ok.ru o RPMVid) y vaciar la caché.
 - Las carátulas son las del propio sitio. El icono usa su marca: el texto «LACARTOONS» en la tipografía Luckiest Guy (licencia libre) que el
   sitio emplea en su cabecera.
 
-## Cómo funciona RPMVid
+## RPMVid va de último
 
-El reproductor RPMVid es una aplicación de JavaScript. El plugin le pide a su API los datos del video, que llegan cifrados con AES-128-CBC
-(en hexadecimal); los descifra con `kino.crypto` y toma la lista HLS del propio dominio del reproductor. Los segmentos del video solo se
-entregan con el `Referer` y el `Origin` del reproductor, que Kino envía con cada uno. La variante «TikTok» de la lista se descarta: lleva
-segmentos de anuncios.
+Desde noviembre de 2026 RPMVid solo redirige a otro reproductor, que Kino abre en un navegador oculto y puede tardar hasta 20 segundos. Por
+eso se prueba al final, salvo que lo elijas como servidor preferido.
 
 ## Límites
 
-- Si un capítulo solo ofrece un reproductor que no está en la lista (por ahora solo ok.ru y RPMVid), no se abre y Kino lo dice.
+- Si ningún reproductor de un capítulo abre (por ejemplo, porque el video ya no está), Kino lo dice.
 - El sitio no combina el filtro de cadena con el de título, así que la búsqueda dentro de una cadena la hace Kino sobre lo ya cargado.
 
 ## Desarrollo
